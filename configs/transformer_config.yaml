@@ -1,0 +1,8 @@
+model:
+  d_model: 64
+  n_heads: 4
+  n_layers: 3
+data:
+  horizon: 7
+training:
+  epochs: 10

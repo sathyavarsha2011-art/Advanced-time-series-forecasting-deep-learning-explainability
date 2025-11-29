@@ -1,0 +1,19 @@
+# Training configuration
+# Set model_type to one of: transformer, tcn, lstm
+model_type: transformer
+
+model:
+  d_model: 64
+  n_heads: 4
+  n_layers: 3
+  dropout: 0.1
+
+data:
+  horizon: 7
+  input_window: 30
+
+training:
+  epochs: 20
+  batch_size: 64
+  lr: 1e-3
+  early_stopping_patience: 5
